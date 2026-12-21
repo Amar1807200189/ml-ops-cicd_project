@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+joblib
+pytest  #check predict is working is right or wrong
+
+
+
+
